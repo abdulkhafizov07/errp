@@ -1,9 +1,0 @@
-*.o
-*.out
-*.a
-
-*~
-*.swp
-*.DS_Store
-
-*.tar
